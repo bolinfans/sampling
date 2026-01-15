@@ -40,30 +40,95 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this survey is to determine what factors contrubute to high turnover rate in low level empolyees hired in the past 'few' months. The survey will therefor be designed to documment sources of dissatisfaction amoung this group of employees as well as document the qualities of employees belonging to groups with lower turnover rates.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population:
+All individuals who have been employed with our company within the past 3 years. This includes individuals who are currently employed, and those who were hired or done any work for us within this time frame.
+
+Sampling Frame:
+The company's employee email databse. A list of emails with each individual email corresponding to an individual employee who has or had worked for our company.
+
+Sampling Units:
+Individual employees or former employees who have been employed with us in the past 3 years.
+
+Observational Units:
+Individual emloyees or former emplotees who have responded to our survey on work experience.
+
+Sampling Strategy:
+Quota Sampling. The population is divided into 2 strata; current and former employees. The survey is sent to all individuals in the sampling frame by company email, and we enforce a quota of X current and Y former employees to respond to this survey before analyzing our data. While this method is suceptable to a few sources of bias, I think the advantages outweigh them. 
+
+The main reason I selected this sampling strategy is that it could be able to sample individuals not currently employed by the company. This avoids the coverage bias that comes with only surveying current employees since data collected from these employees cannot be used to represent the attitudes/work experiences of those who have left the company.
+
+However, this sampling strategy is prone to non-response bias. Individuals not currently employed by our company are less likely to respond to our survey than those currently employed. Furthermore, this lower sample size could lead to measurement bias, since former employees may be dissatisfied with the company could be more likely to give negative feedback, while those who feel neutral towards the company may ignore the survey. I hope that choosing Quota sampling would give a high enough response rate to reduce non-response bias.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. How long have you worked for this company?
+- [ ] < 3 months
+- [ ] 3-6 months
+- [ ] 6-12 months
+- [ ] 1-2 years
+- [ ] 2-3 years
+- [ ] > 3 years
+
+2. Are you currently employed at this company?
+- [ ] Yes
+- [ ] No
+
+3. What Department of the company is your latest role in?
+- [ ] Human Resources
+- [ ] Accounting
+- [ ] IT
+- [ ] Customer Service
+- [ ] Sales
+- [ ] Front-end development
+- [ ] Back-end development
+
+4. Did you work remotely or on-site?
+- [ ] Completely remote work
+- [ ] Hybrid work
+- [ ] Completely on-site work
+
+5. Overall, how satisfied are you about your most recent role at the company?
+- [ ] Very Satisfied
+- [ ] Satisfied
+- [ ] Neutral
+- [ ] Dissatisfied
+- [ ] Very Dissatisfied
+
+6. How would you rate your relationship with your supervisor?
+- [ ] Very Possitive
+- [ ] Possitive
+- [ ] Neutral
+- [ ] Negative
+- [ ] Very Negative
+
+7. How would managable is your current workload
+- [ ] Very Managable
+- [ ] Managable
+- [ ] Neutral
+- [ ] Unmanagable
+- [ ] Very Unmanagable
+
+8. Which of the following factors most affect your job satisfaction? (Select up to 3)
+- [ ] Work-life balance
+- [ ] Workplace culture
+- [ ] Salary
+- [ ] Benifits
+- [ ] Advancement opportunities
+- [ ] Job security
+## This question may be a little more prone to measurement error since the answers are a bit ambiguous, and not mutually exclusive. However, I think it is valuable to include because we want more detailed feedback on what areas we should improve
+
+
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +136,58 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type
+- 2 stage sampling
+- 1) Stratafied probability sampling: first sampling unit is one group of telephone numbers linked to one address selected from a strata defined by census area. 
+- 2) Then select a telephone number associated with an individual member of the household aged 15+. These are individual sampling units 
+
+2. Sample size
+- Approximately 20,000 respondents
+
+3. Target population
+- All non-institutionalized persons in any of the 10 provinces (excludes territories) in Canada ages 15 years or older.
+
+4. Sampling frame
+- Statistics Canada’s common telephone frame. This records landline and cellular telephone numbers associated with addresses. Groups are defined by groups of phone numbers associated with one address.
+
+5. Survey mode(s) 
+- Computer assisted telephone interview
+- Electronic questionaire
+- respondents classified as volunteers do a longer interview, while those that do not volunteer are randomly assigned to do the same long interview, or a short interview
+
+6. Timeline
+- Data was collected from 2018-09-04 to 2018-12-28
+
+7. Response rate
+- 41.9%
+
+8. Weights
+- Respondents are stratafied by income distribution and weighted such that the income distribution of the respondents in each province matches that of the province from the 2017 CIS distribution by province
+- Respondents who are not volunteers are assigned some weight because only a fraction of non-volunteers do the longer survey
+- Bootstrap resampling was also done
+
+9. Data processing
+- data was validated with similar sources of data including older versions of this survey to analyze changes over time
+- data was linked to personal tax reconds if respondents give permission
+- linking data gives more data on income that has a higher non-response rate
+
+10. Cleaning, imputation, etc
+- Cleaning: SSPE processing steps were carried out by subject matter and survey support staff. Both automatic and manual edits were used. Respondent age was checked against respondent birth date.
+- Imputation: A score function selected a 'doner' record with the most similar characteristics to a record with missing data, the 'recipient record'. The value of the doner record was used to fill in the missing data. If no single doner is selected, a group of donors are used
+
+11. Sources of error
+- Sampling error: responses may differe from sample to sample, and differ from the population mean. Bootstraping helps estimate this type of error
+- Non-Sampling error: coverage error due to not including households without telephones in sampling frame and non-response bias, since non-responding individuals may be nmar. Weighting was used to try to account for this.  
+
+12. Limitations, known biases, etc
+- Terretories are excluded from this survey, may lead to coverage error if we are to use results to geenralize to all Canadians instead of those in provinces
+- Coverage error: households without telephones were excluded from the survey population
+- Non-response bias leading to fewer First Nations Peoples' responses. There is little survey data collected from people belonging to First Nations Peoples who live on reserve
+- Questions relating in incomes have high non-response rates
+
+13.
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+https://www150.statcan.gc.ca/n1/pub/89f0115x/89f0115x2019001-eng.htm
 ```
 
 ## Rubric
